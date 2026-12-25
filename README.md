@@ -18,4 +18,4 @@ I build things that bother me.
 
 Web (HTML, CSS, JavaScript, TypeScript, React, Tailwind, Node.js) · Rust · C / C++ · Python · Lua
 
-Open to collaborations and available for commissions.
+Open to collaborations.
